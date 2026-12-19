@@ -9,7 +9,7 @@
 <title>A magnum of champagne</title>
 <meta name="claude:search" content="A story game about driving an early motor car across France in April 1907 to catch a steamer, the prelude to the Peking to Paris motor race. You read short passages, choose what to do, plan each day's road, and look after the car as its parts wear. Text adventure with a road-sign look: blue header, milestone route strip, gauges for petrol, water and oil. Interactive fiction, travel narrative game.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=UnifrakturCook:wght@700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root {
   --enamel: #17396b;
@@ -102,6 +102,12 @@ body.overture #top { display: none; }
 .prog .pk { font-style: italic; color: var(--ink); margin-top: 2px; }
 #journal table.ahead { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .95em; } #journal table.ahead th { text-align: left; font-family: var(--display); font-weight: 600; letter-spacing: .05em; text-transform: uppercase; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--line); padding: 3px 4px; }
 #journal table.ahead td { padding: 4px; border-bottom: 1px solid var(--line); vertical-align: top; } #journal table.ahead tr.short td { color: var(--borne); } #journal .sells { font-size: .85em; } #journal .gr { font-size: .85em; font-style: italic; color: var(--muted); } #journal .dl { margin: 2px 0 8px; font-weight: 600; } #journal .fine { font-size: .85em; font-style: italic; color: var(--muted); margin-top: 6px; }
+.leaf { max-width: 29em; margin: 1.5em auto 1.7em; padding: 10px 22px 14px 46px; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 2px; box-shadow: 0 1px 0 rgba(0,0,0,.25); transform: rotate(-.4deg);
+  background-image: repeating-linear-gradient(to bottom, transparent 0, transparent calc(1.62em - 1px), var(--line) calc(1.62em - 1px), var(--line) 1.62em); background-position: 0 2.3em; }
+.leaf::before { content: ""; position: absolute; left: 34px; top: 0; bottom: 0; border-left: 1px solid var(--borne, #c0443c); opacity: .55; }
+.leaf .lh { display: block; font-family: var(--display); font-style: normal; font-size: .68em; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.leaf .ld { display: block; font-family: "Caveat", "Segoe Script", "Bradley Hand", "Comic Sans MS", cursive; font-weight: 700; font-size: 1.25em; line-height: 1.3; margin-top: 2px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.leaf p { margin: 0; font-family: "Caveat", "Segoe Script", "Bradley Hand", "Comic Sans MS", cursive; font-weight: 500; font-size: 1.32em; line-height: 1.227; }
 .wire { max-width: 31em; margin: 1.5em auto 1.7em; padding: 12px 24px 14px; background: var(--card); border: 1px solid var(--line); border-top: 4px double var(--ink); border-bottom: 4px double var(--ink); font-family: "Old Standard TT", "Century Schoolbook", "Bookman Old Style", Georgia, serif; }
 .wire .wm { display: block; text-align: center; font-family: "UnifrakturCook", "Old English Text MT", "Old Standard TT", Georgia, serif; font-weight: 700; font-size: 1.55em; line-height: 1.15; letter-spacing: .01em; }
 .wire .wb { display: block; text-align: center; font-style: italic; font-size: .82em; color: var(--muted); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 6px 0 10px; padding: 3px 0; letter-spacing: .03em; }
