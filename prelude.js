@@ -188,7 +188,9 @@ She nods to you, civilly, as one nods to a guest from the same hotel, and goes b
 
 He gets up.
 
-"I'd still go, {sir}. I've come this far to see whether she'll do it."`,choices:[{t:"Find the railway station",do:x=>x.set("missed_boat"),go:"@end"}]}},card:{kicker:"Prelude",title:"The run to the boat",line:"Paris to Marseille, 11 to 14 April 1907",art:"t-prelude",begin:"Go up to the offices of Le Matin",text:`Five motor cars are to be driven from Peking to Paris: eight thousand miles, across two continents, most of it where no wheel has been but a cart's. There are no rules. The prize is a bottle of wine. Nobody who knows anything about motor cars believes that it can be done, and one or two people have put money on its not being.
+"I'd still go, {sir}. I've come this far to see whether she'll do it."`,choices:[{t:"Find the railway station",do:x=>x.set("missed_boat"),go:"@end"}]}},card:{kicker:"Prelude",title:"The run to the boat",line:"Paris to Marseille, 11 to 14 April 1907",art:"t-prelude",begin:"Go up to the offices of Le Matin",text:`In January a Paris newspaper asked whether anyone would drive a motor car from Peking to Paris, and five crews were foolish enough to say yes.
+
+There is no road from Peking to Paris. They are going anyway: eight thousand miles, across two continents, most of it where no wheel has been but a cart's. There are no rules. The prize is a bottle of wine. Nobody who knows anything about motor cars believes that it can be done, and one or two people have put money on its not being.
 
 First the cars must get to China, and the boat loads at Marseille on Sunday morning. Between you and the quay there are nearly five hundred miles of the Route Nationale 7, a car nobody has heard of, and a mechanic you found through an advertisement. It is the only trial you will have of either. What you learn on the way south, about her and about the four crews going with you, is what you will know when the road stops.`},overture:{art:"z-card",begin:"Four months earlier",text:`*Paris, a Sunday in August, 1907.*
 
