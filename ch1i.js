@@ -270,7 +270,11 @@ Anselme looks at the nick for some time.
 
 "The tubes," he says. "Yes." It is the first word he has spoken. It appears to surprise him.`,go:"n_press"}:null,K.goldtip2||K.victim?{t:"Put the pin to him: the chain on the steppe, and what was left lying by the wheel",do:y=>done(y,"pin"),say:`"The pin was drawn," you say, "by somebody who left a cigarette end beside the wheel, with a gold tip. A careless thing to leave."
 
-"It was not careless." He says it before he can stop himself; a waiter cannot bear to be thought clumsy. "I was given a case of them. To leave one, where it would be found." He shuts his mouth. It is too late, and he knows it.`,go:"n_press"}:null,K.book?{t:"Put the inn yard in the passes to him: a man with a great many buttons",do:y=>done(y,"buttons"),say:`You tell him what an ostler drew on a wall with a burnt stick, two months ago, in China: a man, and buttons down his front.
+"It was not careless." He says it before he can stop himself; a waiter cannot bear to be thought clumsy. "I was given a case of them. To leave one, where it would be found." He shuts his mouth. It is too late, and he knows it.`,go:"n_press"}:null,K.trail?{t:"Put the depots to him: every store of yours in Siberia, counted before you came",do:y=>done(y,"trail"),say:`You name the towns, in order. You name the cuff. ${K.trail2?"You tell him about the boy.":"You tell him how he counts."}
+
+He has been looking at the cobbles. Now he looks at you, for the first time, with something that is very nearly professional respect.
+
+"One was told that the English noticed nothing," says Anselme.`,go:"n_press"}:null,K.book?{t:"Put the inn yard in the passes to him: a man with a great many buttons",do:y=>done(y,"buttons"),say:`You tell him what an ostler drew on a wall with a burnt stick, two months ago, in China: a man, and buttons down his front.
 
 Anselme looks down at his own jacket. It has eleven.
 
@@ -282,7 +286,7 @@ There is a nick in the razor. There is the same nick in every cut.
 
 Anselme looks at the row for some time. "He is very thorough, your mechanic," he says. It is the first thing that he has said; and after it, it is easier to go on than to stop.`,go:"n_press"}].filter(Boolean)}},n_press:{art:"n-caught",text:x=>`After that it is only a matter of asking in the right order, and of not seeming to want the answer.
 
-He was put into the red car at Marseille, to see that the Frenchman did as he was told, and to do what the Frenchman would not. ${{razor:"The tubes he has owned to.",pin:"The pin he has owned to.",buttons:"The yard in the passes he has as good as owned to.",glove:"The glove he has owned to.",tin:"What is on the cobbles he does not dispute."}[x.g.flags.anselme_press]||""} The rest comes a piece at a time, each piece when he sees that you have the one before it: the watchman's tea at Smolensk; the tyres; the glove${x.flag("lost_glove")?"":", taken out of the car at Moscow while Pike was at breakfast"}. Tonight it was to have been the Halvorsen again. Not the tyres. The steering.
+He was put into the red car at Marseille, to see that the Frenchman did as he was told, and to do what the Frenchman would not. ${{razor:"The tubes he has owned to.",pin:"The pin he has owned to.",buttons:"The yard in the passes he has as good as owned to.",glove:"The glove he has owned to.",tin:"What is on the cobbles he does not dispute.",trail:"The depots he has owned to: he counted, he says, so that the gentleman who paid should know what there was to stop."}[x.g.flags.anselme_press]||""} The rest comes a piece at a time, each piece when he sees that you have the one before it: the watchman's tea at Smolensk; the tyres; the glove${x.flag("lost_glove")?"":", taken out of the car at Moscow while Pike was at breakfast"}. Tonight it was to have been the Halvorsen again. Not the tyres. The steering.
 
 "He said she is the one who will win," says Anselme, "if she is let."
 
