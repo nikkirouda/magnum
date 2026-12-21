@@ -262,11 +262,41 @@ The thing on the cobbles is a razor.
 
 He is in a waiter's black jacket. You have seen him most days since Peking, at the back of the red Sirdey, with a spanner he never used: Fauconnier's mechanic${x.flag("toast_mechanics")?", Anselme, whose name had to be fetched from the kitchen at Nizhny":", whose name, it now appears, is Anselme"}.
 
-He is not a brave man, and he is not paid to be. He talks before he is asked. He was put into the Sirdey at Marseille by an English gentleman, to see that the Frenchman did as he was told and to do what the Frenchman would not. The pin at Omsk was his. The watchman's tea at Smolensk was his; and the tyres; and the glove, which he took at Moscow on instructions${x.flag("lost_glove")?"":", out of the car, while Pike was at breakfast"}. Tonight it was to have been the Halvorsen again: not the tyres. The steering.
+He is not a brave man; but he is paid, and he says nothing. He looks at the cobbles between his knees, as a waiter looks at a cloth while a customer disputes the bill, and he waits for it to be over.
 
-"He said she is the one who will win," says Anselme, "if she is let."`},choices:x=>[{t:"Send for the others",do:y=>{y.set("anselme_caught");y.set("tratt_cleared");if(y.flag("vance_rupture"))y.set("vance_mended");y.rel("vance",2)},go:"n_caught2"}]},n_caught2:{art:"md-vance-friendly",text:x=>`They come down in what they have on.${x.flag("tratt_stranded")?"":" The Rittmeister is in his tunic; one supposes that he sleeps in it."}
+"He'll sit like that till the police come," says Pike, low. "And they'll have him for a razor in a yard, and nothing else, and he knows it. If there's a thing to be put to him, {sir}, it's now, and it's you."`},choices:x=>{const K=x.g.flags.clues||{},done=(y,k)=>{y.g.flags.anselme_press=k};return[K.razor?{t:"Put the tubes to him: each slit in the same place, a hand's breadth from the valve",do:y=>done(y,"razor"),say:`You say it quietly: where, and how many, and the length of the cut. Pike picks the razor up off the cobbles and turns it to the lantern. There is a nick in the edge, a third of the way along.
 
-Anselme says it all again, to the yard. Nobody interrupts him.
+Anselme looks at the nick for some time.
+
+"The tubes," he says. "Yes." It is the first word he has spoken. It appears to surprise him.`,go:"n_press"}:null,K.goldtip2||K.victim?{t:"Put the pin to him: the chain on the steppe, and what was left lying by the wheel",do:y=>done(y,"pin"),say:`"The pin was drawn," you say, "by somebody who left a cigarette end beside the wheel, with a gold tip. A careless thing to leave."
+
+"It was not careless." He says it before he can stop himself; a waiter cannot bear to be thought clumsy. "I was given a case of them. To leave one, where it would be found." He shuts his mouth. It is too late, and he knows it.`,go:"n_press"}:null,K.book?{t:"Put the inn yard in the passes to him: a man with a great many buttons",do:y=>done(y,"buttons"),say:`You tell him what an ostler drew on a wall with a burnt stick, two months ago, in China: a man, and buttons down his front.
+
+Anselme looks down at his own jacket. It has eleven.
+
+"It was under the dust-coat," he says, at last. "One is cold, at night, in those hills." He does not say what he was doing in the yard. He has said enough.`,go:"n_press"}:null,x.flag("lost_glove")||x.flag("vance_rupture")?{t:"Put the glove to him",do:y=>done(y,"glove"),say:`"A driving gauntlet," you say. "The right. Mine."
+
+He does not look up. "On instructions," says Anselme. "I do not wear another person's gloves for pleasure."`,go:"n_press"}:null,{t:"Have Pike lay out what he has kept",note:"He has kept things, it appears, since Mongolia.",do:y=>done(y,"tin"),say:`Pike goes to the car and comes back with a biscuit tin. He has kept things: each wrapped in a page of the *Autocar*. He lays them on the cobbles, in the order in which they happened, and puts the razor down beside the first of them, and says nothing at all.
+
+There is a nick in the razor. There is the same nick in every cut.
+
+Anselme looks at the row for some time. "He is very thorough, your mechanic," he says. It is the first thing that he has said; and after it, it is easier to go on than to stop.`,go:"n_press"}].filter(Boolean)}},n_press:{art:"n-caught",text:x=>`After that it is only a matter of asking in the right order, and of not seeming to want the answer.
+
+He was put into the red car at Marseille, to see that the Frenchman did as he was told, and to do what the Frenchman would not. ${{razor:"The tubes he has owned to.",pin:"The pin he has owned to.",buttons:"The yard in the passes he has as good as owned to.",glove:"The glove he has owned to.",tin:"What is on the cobbles he does not dispute."}[x.g.flags.anselme_press]||""} The rest comes a piece at a time, each piece when he sees that you have the one before it: the watchman's tea at Smolensk; the tyres; the glove${x.flag("lost_glove")?"":", taken out of the car at Moscow while Pike was at breakfast"}. Tonight it was to have been the Halvorsen again. Not the tyres. The steering.
+
+"He said she is the one who will win," says Anselme, "if she is let."
+
+"Who said?"
+
+He is silent again. This is the thing that he is paid for.`,choices:x=>[{t:'"A large gentleman. An Englishman. In a white suit."',do:y=>{y.set("anselme_named_quill")},say:`He does not say yes. He looks at you as a man looks who has been told the amount of his own wages by a stranger.
+
+"I never had his name," says Anselme. "One is not given names. One is given an envelope, at the poste restante, in each town; and a word to sign with." He wets his lips. "You will not need me to tell you the word."`,go:"n_caught_send"},{t:'"Fauconnier."',say:`"Him?" For a moment Anselme forgets to be frightened. "I was put there to *watch* him. He would not do the half of it. He wept, at Omsk; I had to do Omsk myself." He looks round the ring of lanterns, and remembers. "It is not him that pays. He has not the price of a tyre."`,go:"n_caught_send"},{t:"Say nothing. Let him look at the faces",say:`You say nothing. Nobody says anything. The searchlight goes over, and comes back, and goes over.
+
+"I never had a name," says Anselme, at last, to the cobbles. "An envelope, in each town, at the poste restante. English money. That is all that I know, and it is all that I was meant to."`,go:"n_caught_send"}]},n_caught_send:{art:"n-caught",text:`Pike has not taken his eyes off him.
+
+"That'll do for the yard," he says. "The rest of them ought to hear it."`,choices:x=>[{t:"Send for the others",do:y=>{y.set("anselme_caught");y.set("tratt_cleared");if(y.flag("vance_rupture"))y.set("vance_mended");y.rel("vance",2)},go:"n_caught2"}]},n_caught2:{art:"md-vance-friendly",text:x=>`They come down in what they have on.${x.flag("tratt_stranded")?"":" The Rittmeister is in his tunic; one supposes that he sleeps in it."}
+
+Anselme is made to say it again, to the yard. It is shorter the second time, and nobody interrupts him.
 
 ${x.flag("vance_mended")?`Miss Vance hears it standing very straight. When he comes to the glove she shuts her eyes for a moment.
 
@@ -314,9 +344,9 @@ And in the window of the station restaurant, on this side, in his white suit, wi
 
 He looks out of the window, at the red car.
 
-"I shall be perfectly candid; it is cheaper. I laid, at Peking, that no car would reach Paris. That book is lost. At Moscow I made another: I took every bet that was offered upon the Austrian, upon yourself, and upon the lady, who between you are all that the public will back; and I put what I had left upon a red motor car at thirty-three to one. I had, you will allow, some influence over its driver."
+"I laid, at Peking, that no car would reach Paris. That book is lost; you have all been most inconsiderate. A prudent man makes another, and I made mine at Moscow. I shall not tell you upon what. You would only drive differently."
 
-"${x.flag("fauc_renounced")||fauc(x)==="parole"||x.flag("fauc_confessed_all")?"I am informed that I have it no longer. He has had an attack of conscience; they are very catching, on that road. So I have no further use for a red motor car, and I have, on the other hand, a piece of paper from a bank at Lyon, which I sent home from Moscow, to be placed where it would do the most good.":x.flag("fauc_gone")?"He has been denounced by you before five crews, and has driven in front of them ever since like a man with the police behind him; which, as it happens, is what he is. I had rather he had been left to me. A frightened man does not win. So I have placed a certain piece of paper where it will at least save my stake.":"He has it still, as far as I am aware. He will pass that bridge with the others, and I shall watch him do it, with every good wish. I mention the gentleman in the silk hat only so that you may know what becomes of him on the day that he ceases to be useful."}"
+"${x.flag("fauc_renounced")||fauc(x)==="parole"||x.flag("fauc_confessed_all")?"There was a person upon whom I relied. I am informed that he has had an attack of conscience; they are very catching, on that road. So I have no further use for him, and I have, on the other hand, a piece of paper from a bank at Lyon, which I sent home from Moscow, to be placed where it would do the most good.":x.flag("fauc_gone")?"He has been denounced by you before five crews, and has driven in front of them ever since like a man with the police behind him; which, as it happens, is what he is. I had rather he had been left to me. A frightened man does not win. So I have placed a certain piece of paper where it will at least save my stake.":"He has it still, as far as I am aware. He will pass that bridge with the others, and I shall watch him do it, with every good wish. I mention the gentleman in the silk hat only so that you may know what becomes of him on the day that he ceases to be useful."}"
 
 He drinks his tea.
 
