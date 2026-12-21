@@ -168,7 +168,7 @@ She is quiet for a while.
 
 "You're restful, England," she says, after a time. "I had not expected it of a competitor." And then the mosquitoes find you both.`,go:"@hub"}]},t_quill2:{title:"A gentleman in white is on the station platform",note:"He has taken off his hat to you.",if:x=>!x.flag("quill_kras")&&x.sim.clock>86,art:"s-quill",text:x=>`Mr Septimus Quill is walking up and down beside the Moscow express, which waits here forty minutes, with a cigar. He looks exactly as he did at Missowaja. You suppose that he travels with a laundry.
 
-"My dear {sir}. I said every platform, and I am a man of my word, within reason." He falls in beside you. ${x.flag("quill_paid")?'"I hope the little matter at the lake was of use. You will have noticed that the petrol was where your list said, all the way. I do not inconvenience my friends."':'"Kansk. Yes. The telegram was rather good, I thought. One has people who compose such things. You must not blame poor Sidorov."'}
+"My dear {sir}. I said every platform, and I am a man of my word, within reason." He falls in beside you. ${x.flag("quill_paid")?'"I hope the little matter at the lake was of use. You will have noticed that the petrol was where your list said, all the way. I do not inconvenience my friends."':'"Kansk. A telegram? My dear {sir}, I lay odds; I do not send telegrams. I am told it was rather well composed. You must not blame poor Sidorov; he believed what he read, which is all one asks of a postmaster."'}
 
 He stops at the end of the platform, where the rails run out west into the forest.
 
