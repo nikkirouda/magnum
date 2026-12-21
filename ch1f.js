@@ -174,6 +174,8 @@ In the evening there is a concert in the public garden, and the five crews sit i
 
 "I have two," says Fauconnier, "and one small motor car to carry them on, and she complains. You would do me a service." He puts it into Pike's hands before Pike can have an opinion. "They told me at the last post that the English car had been seen at the roadside with a wheel off. I said: that is my friend; and I went to my baggage." He spreads his hands. "Pay me at Paris. Or do not pay me. I shall have forgotten."
 
+The tall mechanic, who carried it up the stairs for him, waits on the landing with his hands folded. He has a way of looking at a room as if he were to be asked afterwards what was in it.
+
 He will not come in. He has, he says, an audience waiting, and a story about wolves that has improved since Omsk.
 
 Pike turns the cover over when he has gone. He looks at the size on the label, and then at the little red car across the yard, and then at the label again.
