@@ -172,7 +172,7 @@ You sleep. You are shaved by a barber. You eat a dinner with seven courses and a
 
 In the evening there is a concert in the public garden, and the five crews sit in a row and are stared at.`,choices:[{t:"Until evening",still:true,do:x=>{x.g.flags.rested_omsk=(x.g.flags.rested_omsk||0)+1;x.sim.clock+=Math.max(1,17.5-x.hour);const c=x.car;c.crew.fatigue=0;c.grease=0;c.cooling.clog=0;c.carb.dust=0;c.frame.strain=Math.max(0,c.frame.strain-.08);c.wheels.forEach(w=>{w.dry=0;w.loose=Math.max(0,w.loose-.06)});c.springs.forEach(s=>{s.fatigue=Math.max(0,s.fatigue-.05)});if(x.g.flags.rested_omsk===2)c.tyres.slice(0,2).forEach(t=>{if(x.car.stores.covers>0){t.wear=0;t.patches=0;x.car.stores.covers--}})},go:"@hub"}]},e_eve_vance:{title:"Miss Vance is on the balcony",art:"e-vance",text:x=>`The Rossiya has a balcony over the river, with a lamp, and she has it to herself: her feet on the rail, a glass of tea going cold, the pad on her knee and nothing written on it.
 
-"England. Come and be useful. I've got a dispatch to file and a rival in the building, and I can't think of a word." She moves her feet. ${x.flag("yenisei")?`"I've been spoiled, you see. I got used to rivers with you beside them."`:'"Sit there, where the light is, and look like a hero. It may help."'}
+"England. Come and be useful. I've got a dispatch to file and a rival in the building, and I can't think of a word." She moves her feet. ${x.flag("yenisei")?'"I told you a thing by a river that I have told nobody. I find it has made you easier to sit beside, which was not the intention."':'"Sit there, where the light is, and look like a hero. It may help."'}
 
 ${N(x)?`She lets you sit. Then, in the same voice:
 
